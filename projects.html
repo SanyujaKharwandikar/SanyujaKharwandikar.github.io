@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>projects | Sanyuja Kharwandikar</title>
+  <meta name="description" content="Projects by Sanyuja Kharwandikar: high-speed wheeled-legged quadruped locomotion, emergent cooperative transport with quadrotors, ROS 2 and PX4 autonomy.">
+  <meta name="author" content="Sanyuja Kharwandikar">
+  <link rel="canonical" href="https://sanyujakharwandikar.github.io/projects.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="projects | Sanyuja Kharwandikar">
+  <meta property="og:url" content="https://sanyujakharwandikar.github.io/projects.html">
+  <meta property="og:image" content="https://sanyujakharwandikar.github.io/assets/video/quadrotors-figure-eight.jpg">
+  <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Roboto+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="navbar">
+    <div class="container">
+      <a class="brand" href="index.html"><b>Sanyuja</b> Kharwandikar</a>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="index.html">about</a></li>
+          <li><a href="projects.html" aria-current="page">projects</a></li>
+          <li><a href="cv.html">cv</a></li>
+          <li>
+            <button class="theme-toggle" type="button" aria-label="Switch to light theme">
+              <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+              <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+            </button>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <header class="post-header">
+      <h1 class="post-title">projects</h1>
+      <p class="post-description">Robot learning, autonomy and hardware, newest first.</p>
+    </header>
+
+    <ul class="toc" aria-label="On this page">
+      <li><a href="#quadruped">Wheeled-legged quadruped</a></li>
+      <li><a href="#quadrotors">Cooperative quadrotors</a></li>
+      <li><a href="#warehouse">Warehouse robot</a></li>
+      <li><a href="#irrigation">Dual-drone irrigation</a></li>
+      <li><a href="#ballbot">Ball balancing bot</a></li>
+      <li><a href="#other">Other work</a></li>
+    </ul>
+
+    <!-- ============ QUADRUPED ============ -->
+    <article class="project" id="quadruped">
+      <h2>High-speed wheeled-legged quadruped locomotion</h2>
+      <p class="meta">2026 · Inter IIT Tech Meet 15.0 · xTerra Robotics (DHAV-Hy) · Team lead</p>
+
+      <p>A proprioceptive locomotion policy for the DHAV-Hy wheeled-legged quadruped, trained with PPO in MuJoCo-Warp across 12,288 parallel environments. The deployed policy reads a 360-dimensional observation history and outputs 16 motor targets.</p>
+      <ul class="points">
+        <li>Designed a command-lane curriculum with actuator and terrain domain randomisation.</li>
+        <li>Explored DAgger-style teacher supervision, UCB-based failure mining and KL-adaptive PPO updates to improve high-speed wheel–leg coordination.</li>
+        <li>Evaluated on 512 randomised terrain worlds in simulation, and tested against 250&nbsp;N pushes and for controlled stopping.</li>
+      </ul>
+
+      <div class="stats">
+        <div><span class="n">17.4 s</span><span class="d">100&nbsp;m dash with a 10&nbsp;kg payload</span></div>
+        <div><span class="n">0 / 512</span><span class="d">falls across randomised terrain worlds</span></div>
+        <div><span class="n">12,288</span><span class="d">parallel training environments</span></div>
+      </div>
+
+      <div class="clips">
+        <figure class="clip">
+          <video src="assets/video/quadruped-flat-sprint.mp4" poster="assets/video/quadruped-flat-sprint.jpg" autoplay muted loop playsinline preload="metadata" width="960" height="480" aria-label="Wheeled-legged quadruped sprinting on flat ground"></video>
+          <figcaption><b>Flat-ground sprint.</b> Commanded 7.8&nbsp;m/s; covers 29&nbsp;m in 6&nbsp;s and reaches 6.5&nbsp;m/s.</figcaption>
+        </figure>
+        <figure class="clip">
+          <video src="assets/video/quadruped-steps.mp4" poster="assets/video/quadruped-steps.jpg" autoplay muted loop playsinline preload="metadata" width="960" height="480" aria-label="Quadruped climbing a flight of 8 centimetre steps"></video>
+          <figcaption><b>8&nbsp;cm steps.</b> Climbs a flight of 8&nbsp;cm steps at a 7.5&nbsp;m/s command, covering 13&nbsp;m in 4&nbsp;s.</figcaption>
+        </figure>
+        <figure class="clip">
+          <video src="assets/video/quadruped-push.mp4" poster="assets/video/quadruped-push.jpg" autoplay muted loop playsinline preload="metadata" width="960" height="480" aria-label="Quadruped recovering from a push while sprinting"></video>
+          <figcaption><b>Push recovery.</b> Pushed mid-sprint at a 7.5&nbsp;m/s command; recovers and keeps accelerating to 6.6&nbsp;m/s.</figcaption>
+        </figure>
+        <figure class="clip">
+          <video src="assets/video/quadruped-turn.mp4" poster="assets/video/quadruped-turn.jpg" autoplay muted loop playsinline preload="metadata" width="960" height="480" aria-label="Quadruped turning in place"></video>
+          <figcaption><b>Turn in place.</b> Zero forward command with a yaw command of −1.0; stays within 0.1&nbsp;m of where it started.</figcaption>
+        </figure>
+      </div>
+      <p class="clips-note">All clips are simulation renders.</p>
+
+      <ul class="tags" aria-label="Methods">
+        <li>PPO</li><li>MuJoCo-Warp</li><li>Curriculum learning</li><li>Domain randomisation</li><li>DAgger</li>
+      </ul>
+    </article>
+
+    <!-- ============ QUADROTORS ============ -->
+    <article class="project" id="quadrotors">
+      <h2>Emergent cooperative transport with heterogeneous quadrotors</h2>
+      <p class="meta">Feb 2025 – present · IISc Bangalore · Research internship</p>
+
+      <figure class="clip wide">
+        <video src="assets/video/quadrotors-figure-eight.mp4" poster="assets/video/quadrotors-figure-eight.jpg" autoplay muted loop playsinline controls preload="metadata" width="1280" height="720" aria-label="Three quadrotors carrying a cable-suspended payload around a figure-eight"></video>
+        <figcaption><b>Figure-eight transport.</b> Three quadrotors carry a cable-suspended payload around a figure-eight. The dashed yellow line is the reference; the cyan line traces the path followed.</figcaption>
+      </figure>
+
+      <p style="margin-top:22px">I started the Emergent Load-Sharing Drones project with the objective of investigating how multiple quadrotors could learn to cooperatively transport a suspended payload through emergent coordination.</p>
+      <p>I initially focused on developing a physically realistic simulation in MuJoCo, modelling quadrotor dynamics, suspended payloads and cable interactions. Once the environment was functional, I implemented a single-agent PPO controller using Stable-Baselines3.</p>
+      <p>The initial experiments revealed an interesting problem: the agent learned to stabilise and remain airborne but struggled to transport the payload accurately. This led me to investigate reward hacking and redesign the reward function to prioritise payload progress, altitude maintenance and cable behaviour.</p>
+      <p>I subsequently improved the observation space, training infrastructure, logging and evaluation pipeline.</p>
+      <p>After establishing the single-drone baseline, I moved towards multi-agent cooperative transportation using two quadrotors connected to a shared payload. I developed a MAPPO-based environment with individual agent observations and teammate information.</p>
+      <p>This introduced additional challenges, particularly cable crossing, unstable lifting configurations and reward-design issues. I iteratively investigated these problems by modifying the environment dynamics, termination conditions and cooperative reward formulation.</p>
+      <p>The broader research objective is to understand how cooperative transportation strategies can emerge through reinforcement learning and physical interactions, rather than relying entirely on manually programmed coordination rules.</p>
+
+      <ul class="tags" aria-label="Methods">
+        <li>MuJoCo</li><li>PPO (Stable-Baselines3)</li><li>MAPPO</li><li>Reward design</li><li>Cable-suspended payloads</li>
+      </ul>
+    </article>
+
+    <!-- ============ WAREHOUSE ============ -->
+    <article class="project" id="warehouse">
+      <h2>Autonomous warehouse inventory robot</h2>
+      <p class="meta">2025 · Inter IIT Tech Meet 14.0</p>
+      <p>A ROS&nbsp;2 ground robot that navigates a warehouse and scans QR-coded inventory, with a belt-driven vertical lift giving 1.5&nbsp;m of travel.</p>
+      <ul class="points">
+        <li>Navigation and scanning accuracy of ±10&nbsp;cm / ±2&nbsp;cm using SLAM Toolbox, AMCL and Nav2.</li>
+        <li>Full traversal in under 3 minutes.</li>
+      </ul>
+      <ul class="tags" aria-label="Methods"><li>ROS 2</li><li>Nav2</li><li>SLAM Toolbox</li><li>AMCL</li></ul>
+      <p class="links">
+        <a href="https://drive.google.com/file/d/1vLf5G1CSQby1Jvcbkg2Nl5foRoAVJVzc/view">Report</a>
+        <a href="https://drive.google.com/file/d/1TlRU_t8xEScm8GgY5eg4ZUpSQZtxhQC9/view">Demo</a>
+        <a href="https://drive.google.com/file/d/1rY1LLcURDLvGW-f5ketTKYrn5tsmeUmM/view">Certificate</a>
+      </p>
+    </article>
+
+    <!-- ============ IRRIGATION ============ -->
+    <article class="project" id="irrigation">
+      <h2>Coordinated dual-drone irrigation system</h2>
+      <p class="meta">2025 · IITI Summer of Code</p>
+      <p>Two PX4 drones in Gazebo split an irrigation job between them using utility-based task allocation over distance, battery level and moisture, with collision avoidance for synchronised flight.</p>
+      <ul class="tags" aria-label="Methods"><li>PX4</li><li>Gazebo</li><li>Task allocation</li><li>Multi-UAV</li></ul>
+      <p class="links">
+        <a href="https://drive.google.com/file/d/1JhHF5stD2lVAGOxmbiukkurI6Tbks1Rv/view">Report</a>
+        <a href="https://drive.google.com/file/d/1ctzZqJm7a9L4oveRv3SuCIoimWOprtFj/view">Certificate</a>
+      </p>
+    </article>
+
+    <!-- ============ BALL BALANCING ============ -->
+    <article class="project" id="ballbot">
+      <h2>Ball balancing bot</h2>
+      <p class="meta">2025 · Course project, Flight Mechanics</p>
+      <p>A camera tracks the ball with OpenCV, a PID controller computes the platform tilt, and inverse kinematics turns it into servo commands sent over an ESP32.</p>
+      <ul class="tags" aria-label="Methods"><li>PID control</li><li>OpenCV</li><li>Inverse kinematics</li><li>ESP32</li></ul>
+      <p class="links">
+        <a href="https://github.com/SanyujaKharwandikar/Ball_balancing_bot">Code</a>
+        <a href="https://drive.google.com/drive/folders/1GKGFd9iE-ZioxqFx_gBQQIrkUhIIBEHF">Project files</a>
+      </p>
+    </article>
+
+    <!-- ============ OTHER ============ -->
+    <article class="project" id="other">
+      <h2>Other work</h2>
+      <ul class="other">
+        <li><div class="t">GPS-denied autonomous navigation, IGVC</div><div class="s">IVDC Club, IIT Indore · 2025 – 26 · <a class="ext" href="https://drive.google.com/file/d/1DOwrpSgmGhDGKVcA1kbWFQTq3us3REVS/view">Project document</a></div></li>
+        <li><div class="t">Vision-based target detection, NIDAR 2026</div><div class="s">Aeromodelling Club, IIT Indore · 2026 · <a class="ext" href="https://drive.google.com/file/d/15VrpKNCcG17NBFLwNxU3HfUfLg3Vl41m/view">Design review</a> · <a class="ext" href="https://drive.google.com/file/d/1yupsIjsYilD27EJN4YYTSZKdviRr81nE/view">Business plan</a> · <a class="ext" href="https://drive.google.com/file/d/1rArKvx6WhAmfOru1k3nT-wmETjoYkStx/view">Certificate</a></div></li>
+        <li><div class="t">Distance-based UAV localisation, NSSS 2026</div><div class="s">With Harsha Tanti and Dr. Abhirup Datta · 2026 · <a class="ext" href="https://drive.google.com/file/d/14aATVGtYPGLs2QZpZHnFmNLnO2R4zAEh/view">Project document</a></div></li>
+        <li><div class="t">Winter internship, hardware domain, SIDDHI 4.0</div><div class="s">Charak Center, IIT Indore · Dec 2025 – Feb 2026 · <a class="ext" href="https://drive.google.com/file/d/1DdUkPCr8x7JDC_pE_YSnhOP8Yra58m4j/view">Report</a> · <a class="ext" href="https://drive.google.com/file/d/1GwbYsVBSV1VlP_xABEFxWyRvwWF8-Njo/view">Certificate</a></div></li>
+        <li><div class="t">Swarm robotics</div><div class="s">Robotics Club, IIT Indore · 2025 – 26</div></li>
+        <li><div class="t">Rocketry team, avionics</div><div class="s">IIT Indore · 2026</div></li>
+      </ul>
+    </article>
+  </main>
+
+  <footer>
+    <div class="container">© 2026 Sanyuja Kharwandikar. Hosted by GitHub Pages.</div>
+  </footer>
+</body>
+</html>
