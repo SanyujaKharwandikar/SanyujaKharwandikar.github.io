@@ -148,6 +148,11 @@ h2.section { font-size: 30px; font-weight: 300; margin: 48px 0 18px; }
 .side-figure img { width: 100%; height: auto; border-radius: 6px; border: 1px solid var(--line); }
 .side-figure figcaption { margin-top: 8px; font-size: 14px; line-height: 1.45; color: var(--muted); }
 
+.figure { margin: 6px 0 4px; }
+.figure img { width: 100%; height: auto; border-radius: 6px; border: 1px solid var(--line); }
+.figure figcaption { margin-top: 8px; font-size: 14.5px; line-height: 1.5; color: var(--muted); }
+.figure figcaption b { color: var(--text); }
+
 .clips { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin: 8px 0 6px; }
 .clip { margin: 0; }
 .clip video { width: 100%; height: auto; aspect-ratio: 2 / 1; object-fit: cover; border-radius: 6px; border: 1px solid var(--line); background: #0d0d0e; }
