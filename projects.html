@@ -61,12 +61,23 @@
       <h2>High-speed wheeled-legged quadruped locomotion</h2>
       <p class="meta">2026 · Inter IIT Tech Meet 15.0 · xTerra Robotics (DHAV-Hy) · Team lead</p>
 
-      <p>A proprioceptive locomotion policy for the DHAV-Hy wheeled-legged quadruped, trained with PPO in MuJoCo-Warp across 12,288 parallel environments. The deployed policy reads a 360-dimensional observation history and outputs 16 motor targets.</p>
-      <ul class="points">
-        <li>Designed a command-lane curriculum with actuator and terrain domain randomisation.</li>
-        <li>Explored DAgger-style teacher supervision, UCB-based failure mining and KL-adaptive PPO updates to improve high-speed wheel–leg coordination.</li>
-        <li>Evaluated on 512 randomised terrain worlds in simulation, and tested against 250&nbsp;N pushes and for controlled stopping.</li>
-      </ul>
+      <div class="with-figure">
+        <div>
+          <p>A proprioceptive locomotion policy for the DHAV-Hy wheeled-legged quadruped, trained with PPO in MuJoCo-Warp across 12,288 parallel environments. The deployed policy reads a 360-dimensional observation history and outputs 16 motor targets.</p>
+          <ul class="points">
+            <li>Designed a command-lane curriculum with actuator and terrain domain randomisation.</li>
+            <li>Explored DAgger-style teacher supervision, UCB-based failure mining and KL-adaptive PPO updates to improve high-speed wheel–leg coordination.</li>
+            <li>Evaluated on 512 randomised terrain worlds in simulation, and tested against 250&nbsp;N pushes and for controlled stopping.</li>
+          </ul>
+        </div>
+        <figure class="side-figure">
+          <picture>
+            <source srcset="assets/img/dhav-hy-with-robot.webp" type="image/webp">
+            <img src="assets/img/dhav-hy-with-robot.jpg" width="800" height="1000" loading="lazy" alt="Sanyuja kneeling next to the purple DHAV-Hy wheeled-legged quadruped on a concrete track beside a sports field">
+          </picture>
+          <figcaption>With the DHAV-Hy robot at IIT Guwahati during Inter IIT Tech Meet 15.0.</figcaption>
+        </figure>
+      </div>
 
       <div class="stats">
         <div><span class="n">17.4 s</span><span class="d">100&nbsp;m dash with a 10&nbsp;kg payload</span></div>
@@ -126,17 +137,28 @@
     <article class="project" id="warehouse">
       <h2>Autonomous warehouse inventory robot</h2>
       <p class="meta">2025 · Inter IIT Tech Meet 14.0</p>
-      <p>A ROS&nbsp;2 ground robot that navigates a warehouse and scans QR-coded inventory, with a belt-driven vertical lift giving 1.5&nbsp;m of travel.</p>
-      <ul class="points">
-        <li>Navigation and scanning accuracy of ±10&nbsp;cm / ±2&nbsp;cm using SLAM Toolbox, AMCL and Nav2.</li>
-        <li>Full traversal in under 3 minutes.</li>
-      </ul>
-      <ul class="tags" aria-label="Methods"><li>ROS 2</li><li>Nav2</li><li>SLAM Toolbox</li><li>AMCL</li></ul>
-      <p class="links">
-        <a href="https://drive.google.com/file/d/1vLf5G1CSQby1Jvcbkg2Nl5foRoAVJVzc/view">Report</a>
-        <a href="https://drive.google.com/file/d/1TlRU_t8xEScm8GgY5eg4ZUpSQZtxhQC9/view">Demo</a>
-        <a href="https://drive.google.com/file/d/1rY1LLcURDLvGW-f5ketTKYrn5tsmeUmM/view">Certificate</a>
-      </p>
+      <div class="with-figure narrow">
+        <div>
+          <p>A ROS&nbsp;2 ground robot that navigates a warehouse and scans QR-coded inventory, with a belt-driven vertical lift giving 1.5&nbsp;m of travel.</p>
+          <ul class="points">
+            <li>Navigation and scanning accuracy of ±10&nbsp;cm / ±2&nbsp;cm using SLAM Toolbox, AMCL and Nav2.</li>
+            <li>Full traversal in under 3 minutes.</li>
+          </ul>
+          <ul class="tags" aria-label="Methods"><li>ROS 2</li><li>Nav2</li><li>SLAM Toolbox</li><li>AMCL</li></ul>
+          <p class="links">
+            <a href="https://drive.google.com/file/d/1vLf5G1CSQby1Jvcbkg2Nl5foRoAVJVzc/view">Report</a>
+            <a href="https://drive.google.com/file/d/1TlRU_t8xEScm8GgY5eg4ZUpSQZtxhQC9/view">Demo</a>
+            <a href="https://drive.google.com/file/d/1rY1LLcURDLvGW-f5ketTKYrn5tsmeUmM/view">Certificate</a>
+          </p>
+        </div>
+        <figure class="side-figure">
+          <picture>
+            <source srcset="assets/img/warehouse-robot-cad.webp" type="image/webp">
+            <img src="assets/img/warehouse-robot-cad.jpg" width="441" height="734" loading="lazy" alt="CAD render of the warehouse robot: a wheeled base with a LiDAR mast and a tall vertical lift carrying a camera">
+          </picture>
+          <figcaption>CAD model of the robot, with the belt-driven vertical lift.</figcaption>
+        </figure>
+      </div>
     </article>
 
     <!-- ============ IRRIGATION ============ -->
