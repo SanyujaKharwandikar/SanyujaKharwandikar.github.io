@@ -159,6 +159,15 @@ h2.section { font-size: 30px; font-weight: 300; margin: 48px 0 18px; }
 .clip.wide video { aspect-ratio: 16 / 9; }
 .clip figcaption { margin-top: 8px; font-size: 14.5px; line-height: 1.5; color: var(--muted); }
 .clip figcaption b { color: var(--text); }
+.clip.demo { margin-top: 24px; }
+.chapters { list-style: none; margin: 8px 0 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 2px 24px; }
+.chapters button {
+  display: flex; gap: 10px; width: 100%; padding: 4px 0; border: 0; background: none; cursor: pointer;
+  font: 300 15px/1.45 var(--sans); color: var(--accent); text-align: left;
+}
+.chapters button:hover { color: var(--accent-hover); text-decoration: underline; text-underline-offset: 3px; }
+.chapters .ts { flex: none; width: 3.2em; font: 400 13.5px/1.6 var(--mono); color: var(--muted); }
+
 .clips-note { font: 400 13px/1.5 var(--mono); color: var(--muted); margin-top: 10px; }
 
 .tags { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; margin: 14px 0 0; padding: 0; }
@@ -206,7 +215,7 @@ footer { margin-top: 64px; border-top: 1px solid var(--line); padding: 20px 0 28
   .profile { float: none; width: 62%; margin: 0 auto 24px; text-align: center; }
   .navbar .brand { display: none; }
   .navbar ul a { padding: 6px 7px; }
-  .clips, .stats { grid-template-columns: 1fr; }
+  .clips, .stats, .chapters { grid-template-columns: 1fr; }
   .with-figure, .with-figure.narrow { grid-template-columns: 1fr; gap: 8px; }
   .with-figure .side-figure { max-width: 340px; margin: 0 auto 8px; }
   .with-figure.narrow .side-figure { max-width: 240px; }

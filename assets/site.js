@@ -20,6 +20,23 @@
     });
   }
 
+  // Chapter buttons jump their video to a time and play it.
+  Array.prototype.forEach.call(document.querySelectorAll("[data-seek]"), function (b) {
+    b.addEventListener("click", function () {
+      var v = document.getElementById(b.getAttribute("data-video"));
+      if (!v) return;
+      var t = parseFloat(b.getAttribute("data-seek"));
+      var go = function () {
+        v.currentTime = t;
+        var p = v.play();
+        if (p && p.catch) p.catch(function () {});
+      };
+      if (v.readyState >= 1) { go(); }
+      else { v.addEventListener("loadedmetadata", go, { once: true }); v.preload = "metadata"; v.load(); }
+      v.scrollIntoView({ block: "nearest", behavior: "smooth" });
+    });
+  });
+
   // Looping clips play only while on screen. With reduced motion they stay
   // paused and get controls instead.
   var videos = Array.prototype.slice.call(document.querySelectorAll("video[autoplay]"));
