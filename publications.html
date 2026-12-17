@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>publications | Sanyuja Kharwandikar</title>
+  <meta name="description" content="Publications by Sanyuja Kharwandikar: NSSS 2026 abstract on distance-based localisation for planetary rotorcraft, the xTerra wheeled-legged locomotion report, and work in preparation for IROS.">
+  <meta name="author" content="Sanyuja Kharwandikar">
+  <link rel="canonical" href="https://sanyujakharwandikar.github.io/publications.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="publications | Sanyuja Kharwandikar">
+  <meta property="og:url" content="https://sanyujakharwandikar.github.io/publications.html">
+  <meta property="og:image" content="https://sanyujakharwandikar.github.io/assets/sanyuja.jpg">
+  <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Roboto+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="navbar">
+    <div class="container">
+      <a class="brand" href="index.html"><b>Sanyuja</b> Kharwandikar</a>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="index.html">about</a></li>
+          <li><a href="publications.html" aria-current="page">publications</a></li>
+          <li><a href="projects.html">projects</a></li>
+          <li><a href="achievements.html">achievements</a></li>
+          <li><a href="cv.html">cv</a></li>
+          <li>
+            <button class="theme-toggle" type="button" aria-label="Switch to light theme">
+              <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+              <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+            </button>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <header class="post-header">
+      <h1 class="post-title">publications</h1>
+      <p class="post-description">Papers, abstracts and reports, newest first.</p>
+    </header>
+
+    <h2 class="year">in preparation</h2>
+    <ol class="pubs">
+      <li class="pub">
+        <span class="badge">In prep.</span>
+        <div>
+          <p class="pub-title">Emergent Cooperative Transport with Heterogeneous Quadrotors</p>
+          <p class="pub-venue"><i>In preparation for submission to IROS.</i> Research internship, Indian Institute of Science, Bangalore. The title is the project's working title.</p>
+          <div class="pub-links">
+            <a class="pub-btn" href="projects.html#quadrotors">Video</a>
+          </div>
+        </div>
+      </li>
+    </ol>
+
+    <h2 class="year">2026</h2>
+    <ol class="pubs">
+      <li class="pub" id="nsss-2026">
+        <span class="badge">NSSS</span>
+        <div>
+          <p class="pub-title">Distance-Based Localization and Vision-Guided Landing for Autonomous Planetary Rotorcraft</p>
+          <p class="pub-authors">Atharva Sunil Chavan, Harsha Avinash Tanti, Abhirup Datta and <b class="me">Sanyuja Kharwandikar</b></p>
+          <p class="pub-venue"><i>Abstract Volume, 23rd National Space Science Symposium (NSSS 2026)</i>, ISRO and NESAC, Umiam, Meghalaya, 23–27 February 2026, pp.&nbsp;261–262. Poster, session PS5. ISBN 978-93-5782-448-4.</p>
+          <div class="pub-links">
+            <button class="pub-btn pub-toggle" type="button" aria-expanded="false" aria-controls="abs-nsss">Abs</button>
+            <a class="pub-btn" href="assets/docs/nsss-2026-abstract.pdf">PDF</a>
+            <a class="pub-btn" href="assets/docs/nsss-2026-abstract-volume.pdf#page=277">E-book</a>
+            <a class="pub-btn" href="https://drive.google.com/file/d/14aATVGtYPGLs2QZpZHnFmNLnO2R4zAEh/view">Project doc</a>
+            <button class="pub-btn pub-toggle" type="button" aria-expanded="false" aria-controls="bib-nsss">Bib</button>
+          </div>
+          <div class="pub-panel" id="abs-nsss" hidden><p>Reliable navigation poses a significant challenge for deploying aerial systems in extraterrestrial exploration, particularly in environments like the Martian surface where the absence of a Global Positioning System (GPS) renders traditional methods ineffective. This critical gap necessitates the development of alternative localization and tracking techniques for stable, autonomous operation in GPS-denied environments. The primary objective of this work was to develop a fully functional autonomous drone capable of reliable navigation in these environments by implementing a self-created localization framework. The system employs an ESP32-based custom flight controller and utilizes three deployable base stations that function as surrogate satellites, enabling precise distance-based localization of the drone. For safe operation, the drone integrates four LiDAR sensors for immediate proximity sensing and an onboard camera for continuous terrain monitoring, advancing the feasibility of drones for planetary exploration. The implemented system is a multi-component autonomous navigation and landing solution built for GPS-denied zones. Its core localization framework uses the three stationary base stations, with the onboard ESP32 flight controller employing an Extended Kalman Filter (EKF) to achieve high-precision real-time coordinate determination. A dedicated Raspberry Pi, paired with the onboard camera, executes OpenCV algorithms for vision-based terrain assessment, identifying the safest landing centroids and calculating the required trajectory plans. Testing validated the system's localization precision and its ability to sustain stable, autonomous flight for 25 minutes under non-standard conditions. This project successfully addresses the critical challenge of autonomous navigation in resource-constrained, GPS-denied extraterrestrial environments. By demonstrating a fully operational system that achieves high positional accuracy and reliable vision-based landing site assessment using custom, low-cost hardware (ESP32 and Raspberry Pi), this work proves the feasibility of deploying agile, self-contained aerial systems for preliminary planetary exploration. The resulting drone represents a significant step toward making complex atmospheric and surface surveying accessible, providing a reliable, low-risk alternative to expensive satellite or fixed-rover platforms, and contributing to the advancement of space technologies.</p></div>
+          <pre class="pub-panel bib" id="bib-nsss" hidden>@inproceedings{chavan2026nsss,
+  title     = {Distance-Based Localization and Vision-Guided Landing for
+               Autonomous Planetary Rotorcraft},
+  author    = {Chavan, Atharva Sunil and Tanti, Harsha Avinash and
+               Datta, Abhirup and Kharwandikar, Sanyuja},
+  booktitle = {Abstract Volume, 23rd National Space Science Symposium
+               (NSSS 2026)},
+  editor    = {Banerjee, Dipankar and Aggarwal, S. P. and Pant, Tarun Kumar
+               and Borgohain, Arup},
+  publisher = {North Eastern Space Applications Centre},
+  address   = {Umiam, Meghalaya, India},
+  pages     = {261--262},
+  year      = {2026},
+  isbn      = {978-93-5782-448-4},
+  note      = {Abstract ID NSSS2026ABS697}
+}</pre>
+        </div>
+      </li>
+      <li class="pub" id="xterra-report">
+        <span class="badge">Report</span>
+        <div>
+          <p class="pub-title">Fast Wheeled-Legged Locomotion Under Actuator and Evaluation Uncertainty</p>
+          <p class="pub-authors">Team 2152 (<b class="me">Sanyuja Kharwandikar</b>, team lead)</p>
+          <p class="pub-venue"><i>End-term technical report, xTerra Robotics high-speed challenge</i>, Inter IIT Tech Meet 15.0, 6 December 2026. Written before the 13 December hardware run.</p>
+          <div class="pub-links">
+            <button class="pub-btn pub-toggle" type="button" aria-expanded="false" aria-controls="abs-xterra">Abs</button>
+            <a class="pub-btn" href="assets/docs/xterra-technical-report.pdf">PDF</a>
+            <a class="pub-btn" href="projects.html#quadruped">Videos</a>
+            <button class="pub-btn pub-toggle" type="button" aria-expanded="false" aria-controls="bib-xterra">Bib</button>
+          </div>
+          <div class="pub-panel" id="abs-xterra" hidden><p>We trained wheeled-legged policies with conservative actuator limits and randomised simulation, then selected S4-soup by comparing speed and stability. S4-soup averages four related actor and critic checkpoints. With 10&nbsp;kg, it completed 512/512 simulated 100&nbsp;m dashes in a mean 17.41&nbsp;s, with no falls and 18 self-collisions, exceeding our earlier limit of 10/512. It fell in 14/128 mirrored-braking and 2/128 tapered-braking tests under unvalidated stand-in laws. One loaded dash in the organisers’ driver took 17.42&nbsp;s without falling. Braking and contact uncertainty limit the results’ hardware relevance; no policy has run on the real robot.</p></div>
+          <pre class="pub-panel bib" id="bib-xterra" hidden>@techreport{team2152_2026xterra,
+  title       = {Fast Wheeled-Legged Locomotion Under Actuator and
+                 Evaluation Uncertainty},
+  author      = {{Team 2152}},
+  institution = {Inter IIT Tech Meet 15.0, xTerra Robotics high-speed
+                 challenge},
+  type        = {End-term technical report},
+  month       = dec,
+  year        = {2026}
+}</pre>
+        </div>
+      </li>
+    </ol>
+  </main>
+
+  <footer>
+    <div class="container">© 2026 Sanyuja Kharwandikar. Hosted by GitHub Pages.</div>
+  </footer>
+</body>
+</html>

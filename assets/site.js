@@ -37,6 +37,23 @@
     });
   });
 
+  // Publication buttons: Abs and Bib each open a panel, one at a time per entry.
+  Array.prototype.forEach.call(document.querySelectorAll(".pub-toggle"), function (b) {
+    b.addEventListener("click", function () {
+      var entry = b.closest(".pub");
+      var wasOpen = b.getAttribute("aria-expanded") === "true";
+      Array.prototype.forEach.call(entry.querySelectorAll(".pub-toggle"), function (o) {
+        o.setAttribute("aria-expanded", "false");
+        var p = document.getElementById(o.getAttribute("aria-controls"));
+        if (p) p.hidden = true;
+      });
+      if (!wasOpen) {
+        var panel = document.getElementById(b.getAttribute("aria-controls"));
+        if (panel) { panel.hidden = false; b.setAttribute("aria-expanded", "true"); }
+      }
+    });
+  });
+
   // Looping clips play only while on screen. With reduced motion they stay
   // paused and get controls instead.
   var videos = Array.prototype.slice.call(document.querySelectorAll("video[autoplay]"));

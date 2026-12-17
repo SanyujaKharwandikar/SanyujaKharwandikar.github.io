@@ -208,6 +208,51 @@ h2.section { font-size: 30px; font-weight: 300; margin: 48px 0 18px; }
 .kv dd { margin: 0; }
 .cv-note { color: var(--muted); font-size: 15px; }
 
+/* ---------- Publications ---------- */
+h2.year {
+  font-size: 34px; font-weight: 300; color: var(--muted); text-align: right;
+  border-top: 1px solid var(--line); padding-top: 10px; margin: 34px 0 4px;
+}
+.post-header + h2.year { margin-top: 8px; }
+.pubs { list-style: none; margin: 0; padding: 0; }
+.pub { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 18px; padding: 16px 0; }
+.pub .badge { justify-self: stretch; }
+.pub p { margin: 0; }
+.pub-title { font-weight: 500; line-height: 1.4; }
+.pub-authors { margin-top: 3px; font-size: 15.5px; }
+.pub-authors .me { text-decoration: underline; text-underline-offset: 3px; }
+.pub-venue { margin-top: 3px; font-size: 15px; color: var(--muted); }
+.pub-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.pub-btn {
+  display: inline-block; padding: 5px 10px; border: 1px solid var(--line); border-radius: 4px;
+  background: transparent; color: var(--text); cursor: pointer;
+  font: 400 12px/1.2 var(--mono); letter-spacing: 0.06em; text-transform: uppercase;
+}
+.pub-btn:hover, .pub-btn[aria-expanded="true"] { border-color: var(--accent); color: var(--accent); text-decoration: none; }
+.pub-panel {
+  margin: 12px 0 0; padding: 12px 14px; border: 1px solid var(--line); border-radius: 6px;
+  background: var(--bg-raised); font-size: 15px; line-height: 1.6;
+}
+.pub-panel.bib { font: 400 13px/1.55 var(--mono); overflow-x: auto; white-space: pre; }
+
+/* ---------- Achievements ---------- */
+.awards { list-style: none; margin: 0; padding: 0; }
+.award { display: grid; grid-template-columns: 110px minmax(0, 1fr); align-items: start; gap: 18px; padding: 20px 0; border-bottom: 1px solid var(--line); }
+.award:first-child { padding-top: 4px; }
+.award:last-child { border-bottom: 0; }
+.award p { margin: 0; }
+.award-side { display: flex; align-items: center; gap: 10px; padding-top: 22px; }
+.award-year { font: 400 14px/1 var(--mono); color: var(--muted); }
+.medal { width: 18px; height: 18px; border-radius: 50%; flex: none; }
+.medal.silver { background: radial-gradient(circle at 35% 35%, #f4f5f7, #a9adb5 70%); }
+.medal.bronze { background: radial-gradient(circle at 35% 35%, #f0c39b, #b0693a 70%); }
+.medal.select { border: 2px solid var(--accent); background: transparent; }
+.medal.rank { background: var(--accent); }
+.award-kind { font: 500 12.5px/1.4 var(--mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.award-title { font-size: 21px; font-weight: 400; margin: 2px 0 4px; }
+.award-detail { font-size: 15.5px; }
+.award .links { margin-top: 8px; font-size: 14.5px; }
+
 /* ---------- Footer ---------- */
 footer { margin-top: 64px; border-top: 1px solid var(--line); padding: 20px 0 28px; font-size: 13.5px; color: var(--muted); text-align: center; }
 
@@ -217,8 +262,16 @@ footer { margin-top: 64px; border-top: 1px solid var(--line); padding: 20px 0 28
   main { padding-top: 36px; }
   .post-title { font-size: 36px; }
   .profile { float: none; width: 62%; margin: 0 auto 24px; text-align: center; }
+  html { scroll-padding-top: 110px; }
   .navbar .brand { display: none; }
-  .navbar ul a { padding: 6px 7px; }
+  .navbar .container { height: auto; min-height: 58px; padding: 6px 0; }
+  .navbar nav { margin: 0 auto; }
+  .navbar ul { flex-wrap: wrap; justify-content: center; }
+  .navbar ul a { padding: 5px 7px; }
+  .pub, .award { grid-template-columns: 1fr; gap: 8px; }
+  .award-side { padding-top: 0; }
+  .pub .badge { justify-self: start; }
+  h2.year { font-size: 28px; }
   .clips, .stats, .chapters { grid-template-columns: 1fr; }
   .with-figure, .with-figure.narrow { grid-template-columns: 1fr; gap: 8px; }
   .with-figure .side-figure { max-width: 340px; margin: 0 auto 8px; }
