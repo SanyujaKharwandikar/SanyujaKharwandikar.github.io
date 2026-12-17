@@ -256,7 +256,6 @@ h2.year {
 .pair { display: grid; grid-template-columns: 1.65fr 1.81fr; gap: 18px; margin: 6px 0 4px; }
 .pair figure { margin: 0; }
 .pair img { width: 100%; height: auto; border-radius: 6px; border: 1px solid var(--line); }
-.pair img.cutout { background: #eceef1; }
 .pair figcaption { margin-top: 8px; font-size: 14.5px; line-height: 1.5; color: var(--muted); }
 .pair figcaption b { color: var(--text); }
 .award-photo { margin: 16px 0 0; max-width: 560px; }
