@@ -253,6 +253,15 @@ h2.year {
 .award-detail { font-size: 15.5px; }
 .award .links { margin-top: 8px; font-size: 14.5px; }
 
+.pair { display: grid; grid-template-columns: 1.65fr 1.81fr; gap: 18px; margin: 6px 0 4px; }
+.pair figure { margin: 0; }
+.pair img { width: 100%; height: auto; border-radius: 6px; border: 1px solid var(--line); }
+.pair figcaption { margin-top: 8px; font-size: 14.5px; line-height: 1.5; color: var(--muted); }
+.pair figcaption b { color: var(--text); }
+.award-photo { margin: 16px 0 0; max-width: 560px; }
+.award-photo img { width: 100%; height: auto; border-radius: 6px; border: 1px solid var(--line); }
+.award-photo figcaption { margin-top: 8px; font-size: 14px; color: var(--muted); }
+
 /* ---------- Footer ---------- */
 footer { margin-top: 64px; border-top: 1px solid var(--line); padding: 20px 0 28px; font-size: 13.5px; color: var(--muted); text-align: center; }
 
@@ -272,7 +281,7 @@ footer { margin-top: 64px; border-top: 1px solid var(--line); padding: 20px 0 28
   .award-side { padding-top: 0; }
   .pub .badge { justify-self: start; }
   h2.year { font-size: 28px; }
-  .clips, .stats, .chapters { grid-template-columns: 1fr; }
+  .clips, .stats, .chapters, .pair { grid-template-columns: 1fr; }
   .with-figure, .with-figure.narrow { grid-template-columns: 1fr; gap: 8px; }
   .with-figure .side-figure { max-width: 340px; margin: 0 auto 8px; }
   .with-figure.narrow .side-figure { max-width: 240px; }
