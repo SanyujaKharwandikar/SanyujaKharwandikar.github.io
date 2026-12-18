@@ -148,7 +148,23 @@
     <article class="project" id="nidar">
       <h2>Vision-based target detection, NIDAR 2026</h2>
       <p class="meta">2026 · NIDAR 2026 · Aeromodelling Club, IIT Indore</p>
-      <p>Vision-based target detection for the Aeromodelling Club's drones in the Disaster Management problem statement at NIDAR 2026. The team placed 32nd in Disaster Management and 17th in the Business Strategy Presentation.</p>
+      <div class="with-figure">
+        <div>
+          <p>Team Raptor's two-drone system for the Disaster Management problem statement: a scout quadcopter finds survivors, and a delivery hexacopter brings them survival kits. I was on the autonomy team. We placed 32nd in Disaster Management and 17th in the Business Strategy Presentation.</p>
+          <ul class="points">
+            <li><b>Scout:</b> sweeps the mission area in a lawnmower pattern, detects people with YOLOv8s and BoT-SORT tracking on a Jetson Orin Nano, and sends their GPS positions to the delivery drone over LoRa.</li>
+            <li><b>Delivery:</b> a behaviour tree plans the shortest route through a batch of targets, lines the drone up over each person using its camera, and releases a kit.</li>
+            <li><b>Fail-safes:</b> automatic return to launch on low battery, and an emergency parachute for total loss of propulsion.</li>
+          </ul>
+        </div>
+        <figure class="side-figure">
+          <picture>
+            <source srcset="assets/img/nidar-parachute-cad.webp" type="image/webp">
+            <img src="assets/img/nidar-parachute-cad.jpg" width="730" height="752" loading="lazy" alt="CAD model of the parachute deployment mechanism: an orange cylindrical canister on a square base, with a hinged lid and a servo mounted at the rim">
+          </picture>
+          <figcaption>Parachute deployment mechanism: a 3D-printed canister with a hinged lid, released by a servo.</figcaption>
+        </figure>
+      </div>
       <div class="pair">
         <figure>
           <picture>
@@ -169,7 +185,11 @@
         <video src="assets/video/nidar-payload-drop.mp4" poster="assets/video/nidar-payload-drop.jpg" autoplay muted loop playsinline controls preload="metadata" width="848" height="478" aria-label="Bench test of the drone's payload-drop mechanism: a servo-driven door on the payload box opens and the payload falls out"></video>
         <figcaption><b>Payload-drop mechanism.</b> A bench test in the lab: a servo-driven door on the payload box swings open and releases the payload, with the servo commands sent from a laptop. Muted by default; use the controls for sound.</figcaption>
       </figure>
-      <ul class="tags" aria-label="Methods"><li>Computer vision</li><li>UAV</li><li>Disaster management</li></ul>
+      <figure class="clip wide project-video">
+        <video src="assets/video/nidar-night-flight.mp4" poster="assets/video/nidar-night-flight.jpg" autoplay muted loop playsinline controls preload="metadata" width="848" height="478" aria-label="Night flight test: the drone, carrying its payload box, takes off, hovers and lands in the dark"></video>
+        <figcaption><b>Night flight test.</b> The delivery drone, with its payload box, takes off, hovers and lands after dark. Muted by default; use the controls for sound.</figcaption>
+      </figure>
+      <ul class="tags" aria-label="Methods"><li>UAV</li><li>YOLOv8</li><li>Behaviour trees</li><li>Computer vision</li><li>Disaster management</li></ul>
       <p class="links">
         <a href="https://drive.google.com/file/d/15VrpKNCcG17NBFLwNxU3HfUfLg3Vl41m/view">Design review</a>
         <a href="https://drive.google.com/file/d/1yupsIjsYilD27EJN4YYTSZKdviRr81nE/view">Business plan</a>
