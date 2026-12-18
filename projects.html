@@ -200,15 +200,20 @@
     <!-- ============ WAREHOUSE ============ -->
     <article class="project" id="warehouse">
       <h2>Autonomous warehouse inventory robot</h2>
-      <p class="meta">2025 · Inter IIT Tech Meet 14.0</p>
+      <p class="meta">2025 · Inter IIT Tech Meet 14.0 · Team 76 · Bronze medal</p>
       <div class="with-figure narrow">
         <div>
-          <p>A ROS&nbsp;2 ground robot that navigates a warehouse and scans QR-coded inventory, with a belt-driven vertical lift giving 1.5&nbsp;m of travel.</p>
+          <p>A ROS&nbsp;2 rover that drives itself through warehouse aisles, lines up with each rack and scans QR-coded inventory at different shelf heights. Our team won the bronze medal (3rd place).</p>
           <ul class="points">
-            <li>Navigation and scanning accuracy of ±10&nbsp;cm / ±2&nbsp;cm using SLAM Toolbox, AMCL and Nav2.</li>
+            <li><b>Navigation:</b> maps the warehouse with SLAM Toolbox, localises with AMCL and plans with Nav2, using an RPLidar to detect and avoid obstacles.</li>
+            <li><b>Drive base:</b> Nav2's velocity commands reach the differential-drive motors through an Arduino, using ros2_control and diffdrive_arduino. Wheel encoders send odometry back to ROS&nbsp;2.</li>
+            <li><b>Vertical lift:</b> a NEMA&nbsp;23 stepper and belt drive give the camera 1.5&nbsp;m of travel.</li>
+            <li><b>Rack scanning:</b> the rover aligns with the rack, raises the camera, reads the QR codes and logs each item by rack and shelf.</li>
+            <li><b>Integration:</b> we calibrated the encoder odometry, fixed TF frame mismatches, tuned the Nav2 costmaps and handled dropped serial packets.</li>
+            <li>Navigation and scanning accuracy of ±10&nbsp;cm / ±2&nbsp;cm.</li>
             <li>Full traversal in under 3 minutes.</li>
           </ul>
-          <ul class="tags" aria-label="Methods"><li>ROS 2</li><li>Nav2</li><li>SLAM Toolbox</li><li>AMCL</li></ul>
+          <ul class="tags" aria-label="Methods"><li>ROS 2</li><li>Nav2</li><li>SLAM Toolbox</li><li>AMCL</li><li>ros2_control</li><li>Arduino</li><li>RPLidar</li></ul>
           <p class="links">
             <a href="https://drive.google.com/file/d/1vLf5G1CSQby1Jvcbkg2Nl5foRoAVJVzc/view">Report</a>
             <a href="https://drive.google.com/file/d/1TlRU_t8xEScm8GgY5eg4ZUpSQZtxhQC9/view">Demo</a>
