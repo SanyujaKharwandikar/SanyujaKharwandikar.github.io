@@ -22,6 +22,27 @@
   window.addEventListener("pageshow", function (e) { if (e.persisted) check(); });
 })();
 
+// Fade the page out before opening another page of this site. The fade-in is
+// in style.css. New-tab clicks, external links and same-page links are left alone.
+(function () {
+  var root = document.documentElement;
+  var still = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+  document.addEventListener("click", function (e) {
+    if (e.defaultPrevented || e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey || still.matches) return;
+    var a = e.target.closest && e.target.closest("a[href]");
+    if (!a || a.target || a.hasAttribute("download") || a.origin !== location.origin) return;
+    if (a.pathname === location.pathname || !/(\/|\.html)$/.test(a.pathname)) return;
+    e.preventDefault();
+    if (window.fetch) fetch(a.href).catch(function () {}); // load it during the fade
+    root.classList.add("leaving");
+    setTimeout(function () { location.href = a.href; }, 120);
+  });
+
+  // Going back can restore the faded-out page from memory.
+  window.addEventListener("pageshow", function () { root.classList.remove("leaving"); });
+})();
+
 // Theme toggle (dark by default, choice remembered) and video playback.
 (function () {
   var root = document.documentElement;
