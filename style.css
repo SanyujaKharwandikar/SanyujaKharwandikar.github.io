@@ -10,6 +10,7 @@
   --line: #3a3a3d;
   --accent: #2698ba;
   --accent-hover: #46b4d6;
+  --bronze: #d98e4a;
   --nav-bg: rgba(28, 28, 29, 0.92);
   --width: 820px;
   --sans: "Roboto", "Helvetica Neue", Arial, sans-serif;
@@ -25,6 +26,7 @@
   --line: #dedee2;
   --accent: #1b7593;
   --accent-hover: #12576e;
+  --bronze: #96561f;
   --nav-bg: rgba(255, 255, 255, 0.94);
   color-scheme: light;
 }
@@ -134,6 +136,7 @@ h2.section { font-size: 30px; font-weight: 300; margin: 48px 0 18px; }
 .project:first-of-type { border-top: 0; padding-top: 8px; }
 .project h2 { font-size: 26px; font-weight: 400; margin-bottom: 6px; }
 .project .meta { font: 400 14px/1.5 var(--mono); color: var(--muted); margin-bottom: 16px; }
+.bronze-text { color: var(--bronze); font-weight: 700; }
 .project ul.points { margin: 0 0 1rem; padding-left: 1.2rem; }
 .project ul.points li { margin-bottom: 4px; }
 
