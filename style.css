@@ -3,15 +3,15 @@
    switches to light and remembers the choice.
    ========================================================= */
 :root {
-  --bg: #0d0d0f;
-  --bg-raised: #17161b;
+  --bg: #1c1c1d;
+  --bg-raised: #242426;
   --text: #e6e6e6;
   --muted: #a3a3a3;
-  --line: #2f2c38;
+  --line: #3a3a3d;
   --accent: #b89cff;
   --accent-hover: #d2c0ff;
   --bronze: #d98e4a;
-  --nav-bg: rgba(13, 13, 15, 0.92);
+  --nav-bg: rgba(28, 28, 29, 0.92);
   --width: 820px;
   --sans: "Roboto", "Helvetica Neue", Arial, sans-serif;
   --mono: "Roboto Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;

@@ -1,3 +1,27 @@
+// GitHub Pages lets browsers reuse a saved page for 10 minutes, so after an
+// update some pages would still show the old version. Ask the server for the
+// current one, and reload once if it is newer than the page on screen.
+(function () {
+  if (!window.fetch || location.protocol === "file:") return;
+  var shown = Date.parse(document.lastModified);
+
+  function check() {
+    fetch(location.href.split("#")[0], { cache: "no-cache" }).then(function (r) {
+      var header = r.ok && r.headers.get("Last-Modified");
+      var latest = header ? Date.parse(header) : NaN;
+      if (!(latest > shown)) return;
+      var key = "reloaded:" + location.pathname;
+      if (sessionStorage.getItem(key) === header) return;
+      sessionStorage.setItem(key, header);
+      location.reload();
+    }).catch(function () {});
+  }
+
+  check();
+  // Going back can restore a page straight from memory.
+  window.addEventListener("pageshow", function (e) { if (e.persisted) check(); });
+})();
+
 // Theme toggle (dark by default, choice remembered) and video playback.
 (function () {
   var root = document.documentElement;
