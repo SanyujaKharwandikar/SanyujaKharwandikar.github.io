@@ -3,15 +3,15 @@
    switches to light and remembers the choice.
    ========================================================= */
 :root {
-  --bg: #1c1c1d;
-  --bg-raised: #242426;
+  --bg: #0d0d0f;
+  --bg-raised: #17161b;
   --text: #e6e6e6;
   --muted: #a3a3a3;
-  --line: #3a3a3d;
-  --accent: #2698ba;
-  --accent-hover: #46b4d6;
+  --line: #2f2c38;
+  --accent: #b89cff;
+  --accent-hover: #d2c0ff;
   --bronze: #d98e4a;
-  --nav-bg: rgba(28, 28, 29, 0.92);
+  --nav-bg: rgba(13, 13, 15, 0.92);
   --width: 820px;
   --sans: "Roboto", "Helvetica Neue", Arial, sans-serif;
   --mono: "Roboto Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
@@ -24,8 +24,8 @@
   --text: #1b1b1d;
   --muted: #62646a;
   --line: #dedee2;
-  --accent: #1b7593;
-  --accent-hover: #12576e;
+  --accent: #7338e2;
+  --accent-hover: #5623b5;
   --bronze: #96561f;
   --nav-bg: rgba(255, 255, 255, 0.94);
   color-scheme: light;
@@ -64,7 +64,7 @@ p { margin: 0 0 1rem; }
 
 .skip {
   position: absolute; left: 12px; top: -60px; z-index: 100;
-  background: var(--accent); color: #fff; padding: 8px 14px; border-radius: 4px;
+  background: var(--accent); color: var(--bg); padding: 8px 14px; border-radius: 4px;
 }
 .skip:focus { top: 12px; }
 
